@@ -1,0 +1,8 @@
+{
+  "description": "Colorful fishes swimming in blue water.",
+  "entry": "index.html",
+  "name": "Colorful Fishes",
+  "platformVersion": 15,
+  "runtime": "static",
+  "slug": "colorful-fishes"
+}
