@@ -1,7 +1,8 @@
 # Colorful Fishes
 
 A colorful aquarium in blue water: fishes swimming, a larger golden fish you
-control that can eat smaller fishes, crabs, lobsters, starfish, jellyfish, an
+control that presents cupcakes to smaller fishes (and can eat the big
+birthday cake, then sing — the cake returns after the song), crabs, lobsters, starfish, jellyfish, an
 octopus, stones, a yellow submarine, and a mermaid sitting on a pile of
 stones. It is also Leah's birthday scene — a "Happy Birthday Leah!" sign,
 fireworks, and a cake with 24 candles on a table in front of the mermaid.
@@ -20,7 +21,9 @@ fireworks, and a cake with 24 candles on a table in front of the mermaid.
 ## Controls
 
 - Drag your finger (or mouse), or use arrow keys / WASD, to steer the big
-  golden fish; it eats smaller fishes and grows.
+  golden fish; smiling, it gives cupcakes to smaller fishes. Guide it to
+  the big cake and it eats the cake, sings Happy Birthday, and the cake
+  returns after the song.
 - Tap the water or **Feed** to drop food; **+ Fish** adds a fish; **Bubbles**
   makes a burst of bubbles.
 - **🌙 Night / ☀️ Day** switches dark night water.
